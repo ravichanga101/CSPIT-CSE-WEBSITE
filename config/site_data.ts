@@ -15,8 +15,8 @@ export interface FacultyMember {
 // ─── Department Data  ($data in PHP) ─────────────────────────────────────────
 export const data = {
   name_of_dept: "Computer Science & Engineering",
-  dept_esta: "2010",
-  dept_b_tech_seats: "180",
+  dept_esta: "2020",
+  dept_b_tech_seats: "90",
 
   // About Us stats
   total_publications: "200+",
