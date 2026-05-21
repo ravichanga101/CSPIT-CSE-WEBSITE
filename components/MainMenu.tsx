@@ -46,8 +46,8 @@ const NAV: NavItem[] = [
   {
     label: "Student Corner",
     children: [
-      { label: "Fees Payment",             href: "https://charusat.edu.in:912/FeesPaymentApp/",   external: true },
-      { label: "University Result",        href: "https://charusat.edu.in:912/UniExamResult/",    external: true },
+      { label: "Fees Payment",             href: "https://support.charusat.edu.in/FeesPaymentApp/",   external: true },
+      { label: "University Result",        href: "https://support.charusat.edu.in/Uniexamresult/",    external: true },
       { label: "Download Forms",           href: "https://drive.google.com/drive/folders/155sBeH_wX6WgCtZ8miIq0x_RgjEggSGt?usp=sharing", external: true },
       { label: "Server Usage Request",     href: "https://shorturl.at/gqJ56", external: true },
       { label: "Hardware Usage Request",   href: "https://shorturl.at/goxJ6", external: true },
